@@ -25,7 +25,8 @@ namespace Presenter
             _view.PetJerboa += Pet;
             _view.FeedJerboa += Feed;
             _view.RefreshJerboaRe += RefreshJerboas;
-
+            // subscribe to diagram request
+            _view.JerboaDiagramRequested += ShowDiagram;
             
         }
         private void LoadAvailableColors()
@@ -183,6 +184,32 @@ namespace Presenter
             catch (Exception ex)
             {
                 _view.DisplayMessage($"ошибка.. :{ex.Message}");
+            }
+        }
+
+        private void ShowDiagram(int id)
+        {
+            try
+            {
+                if (id <= 0)
+                {
+                    _view.DisplayMessage("тушканчик не выбран для диаграммы!");
+                    return;
+                }
+
+                // Optionally verify the jerboa exists via service
+                var jerboa = _service.GetJerboaById(id);
+                if (jerboa == null)
+                {
+                    _view.DisplayMessage($"Тушканчик с ID {id} не найден.");
+                    return;
+                }
+
+                _view.ShowDiagram(id);
+            }
+            catch (Exception ex)
+            {
+                _view.DisplayMessage($"ошибка.. {ex.Message}");
             }
         }
     }

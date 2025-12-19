@@ -104,3 +104,31 @@ C:\Users\Admin\OneDrive\Desktop\laba4\DataAccessLayer\obj\Debug\DataAccessLayer.
 C:\Users\Admin\OneDrive\Desktop\laba4\DataAccessLayer\obj\Debug\DataAcce.E67BD773.Up2Date
 C:\Users\Admin\OneDrive\Desktop\laba4\DataAccessLayer\obj\Debug\DataAccessLayer.dll
 C:\Users\Admin\OneDrive\Desktop\laba4\DataAccessLayer\obj\Debug\DataAccessLayer.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\DataAccessLayer.dll.config
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\DataAccessLayer.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\DataAccessLayer.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\Core.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\Dapper.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\EntityFramework.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\Shared.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\Core.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\Core.dll.config
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\Shared.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\Shared.dll.config
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\Dapper.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\EntityFramework.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\obj\Debug\DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\obj\Debug\DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\obj\Debug\DataAcce.E67BD773.Up2Date
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\obj\Debug\DataAccessLayer.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\DataAccessLayer\obj\Debug\DataAccessLayer.pdb

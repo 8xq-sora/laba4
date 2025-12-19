@@ -32,3 +32,20 @@ C:\Users\Admin\OneDrive\Desktop\laba4\Presenter\obj\Debug\Presenter.csproj.CoreC
 C:\Users\Admin\OneDrive\Desktop\laba4\Presenter\obj\Debug\Presenter.csproj.Up2Date
 C:\Users\Admin\OneDrive\Desktop\laba4\Presenter\obj\Debug\Presenter.dll
 C:\Users\Admin\OneDrive\Desktop\laba4\Presenter\obj\Debug\Presenter.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\Presenter.dll.config
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\Presenter.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\Presenter.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\BusinessLogic.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\Core.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\Shared.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\BusinessLogic.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\BusinessLogic.dll.config
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\Core.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\Core.dll.config
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\Shared.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\bin\Debug\Shared.dll.config
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\obj\Debug\Presenter.csproj.AssemblyReference.cache
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\obj\Debug\Presenter.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\obj\Debug\Presenter.csproj.Up2Date
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\obj\Debug\Presenter.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\Presenter\obj\Debug\Presenter.pdb

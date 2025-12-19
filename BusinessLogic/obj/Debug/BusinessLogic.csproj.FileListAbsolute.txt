@@ -164,3 +164,39 @@ C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\obj\Debug\BusinessLogic.cspr
 C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\obj\Debug\Business.CF5D6E35.Up2Date
 C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\obj\Debug\BusinessLogic.dll
 C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\obj\Debug\BusinessLogic.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\BusinessLogic.dll.config
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\BusinessLogic.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\BusinessLogic.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Castle.Core.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Core.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Dapper.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\DataAccessLayer.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\EntityFramework.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Ninject.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Ninject.Extensions.Factory.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Shared.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Core.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Core.dll.config
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\DataAccessLayer.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\DataAccessLayer.dll.config
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Shared.pdb
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Shared.dll.config
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Dapper.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\EntityFramework.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Ninject.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\Ninject.Extensions.Factory.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\obj\Debug\BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\obj\Debug\BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\obj\Debug\Business.CF5D6E35.Up2Date
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\obj\Debug\BusinessLogic.dll
+C:\Users\Пользователь\source\repos\laba4 1912\laba4\BusinessLogic\obj\Debug\BusinessLogic.pdb

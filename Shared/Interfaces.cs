@@ -21,6 +21,9 @@ namespace Shared
             event Action RefreshJerboaRe;
             //event Action<int> SelectedItemChanged;
 
+            // New event: request to show diagram for a specific Jerboa
+            event Action<int> JerboaDiagramRequested;
+
             //void ShowJerboas(IEnumerable<Jerboa> jerboas);
             //void ShowMessage(string message);
             //Jerboa GetJerboa();
@@ -31,6 +34,9 @@ namespace Shared
             void DisplayJerboas(List<Jerboa> jerboas);
             void DisplayMessage(string message);
             //void ClearSelection();
+
+            // Метод для отображения диаграммы выбранного тушканчика
+            void ShowDiagram(int jerboaId);
 
             // Методы для получения данных от пользователя
             (string name, int colorId) GetNewJerboaData();
