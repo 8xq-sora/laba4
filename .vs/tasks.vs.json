@@ -1,0 +1,25 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "задача-laba 1",
+      "appliesTo": "/",
+      "type": "launch"
+    },
+    {
+      "taskLabel": "задача-laba 1",
+      "appliesTo": "/",
+      "type": "launch"
+    },
+    {
+      "taskLabel": "задача-WinFormsApp",
+      "appliesTo": "WinFormsApp/",
+      "type": "launch"
+    },
+    {
+      "taskLabel": "задача-WinFormsApp",
+      "appliesTo": "WinFormsApp/",
+      "type": "launch"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\Core\bin\Debug\Core.dll.config
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\Core\bin\Debug\Core.dll
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\Core\bin\Debug\Core.pdb
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\Core\obj\Debug\Core.dll
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\Core\obj\Debug\Core.pdb
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\Core\bin\Debug\Core.dll.config
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\Core\bin\Debug\Core.dll
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\Core\bin\Debug\Core.pdb
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\Core\obj\Debug\Core.dll
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\Core\obj\Debug\Core.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\Core\obj\Debug\Core.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\Core\obj\Debug\Core.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\Core\bin\Debug\Core.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\Core\bin\Debug\Core.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\Core\bin\Debug\Core.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\Core.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\Core.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\Core.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\Dapper.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\EntityFramework.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\Dapper.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\EntityFramework.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\obj\Debug\Core.csproj.Up2Date
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\obj\Debug\Core.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\Core\obj\Debug\Core.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\Core.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\Core.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\Core.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\Dapper.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\EntityFramework.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\Dapper.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\EntityFramework.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\obj\Debug\Core.csproj.Up2Date
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\obj\Debug\Core.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\Core\obj\Debug\Core.pdb

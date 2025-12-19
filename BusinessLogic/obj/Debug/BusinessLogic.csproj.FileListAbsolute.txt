@@ -1,0 +1,166 @@
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\obj\Debug\BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\obj\Debug\BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\BusinessLogic.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\BusinessLogic.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\BusinessLogic.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\Core.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\DataAccessLayer.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\EntityFramework.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\Core.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\Core.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\DataAccessLayer.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\DataAccessLayer.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\EntityFramework.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\obj\Debug\Business.CF5D6E35.Up2Date
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\obj\Debug\BusinessLogic.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\obj\Debug\BusinessLogic.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\Dapper.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\Dapper.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba2\BusinessLogic\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\BusinessLogic.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\BusinessLogic.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\BusinessLogic.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Castle.Core.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Core.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Dapper.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\DataAccessLayer.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\EntityFramework.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Ninject.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Ninject.Extensions.Factory.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Core.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Core.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\DataAccessLayer.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\DataAccessLayer.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Dapper.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\EntityFramework.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Ninject.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Ninject.Extensions.Factory.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\obj\Debug\BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\obj\Debug\BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\obj\Debug\Business.CF5D6E35.Up2Date
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\obj\Debug\BusinessLogic.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\BusinessLogic\obj\Debug\BusinessLogic.pdb
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\BusinessLogic.dll.config
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\BusinessLogic.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\BusinessLogic.pdb
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Castle.Core.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Core.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Dapper.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\DataAccessLayer.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\EntityFramework.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Ninject.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Ninject.Extensions.Factory.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Core.pdb
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Core.dll.config
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\DataAccessLayer.pdb
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\DataAccessLayer.dll.config
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Dapper.xml
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\EntityFramework.xml
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Ninject.xml
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\Ninject.Extensions.Factory.xml
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\obj\Debug\BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\obj\Debug\BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\obj\Debug\Business.CF5D6E35.Up2Date
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\obj\Debug\BusinessLogic.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\BusinessLogic\obj\Debug\BusinessLogic.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\obj\Debug\BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\obj\Debug\BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\obj\Debug\BusinessLogic.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\obj\Debug\BusinessLogic.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\BusinessLogic.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\BusinessLogic.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\BusinessLogic.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Castle.Core.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Core.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Dapper.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\DataAccessLayer.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\EntityFramework.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Ninject.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Ninject.Extensions.Factory.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Shared.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Core.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Core.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\DataAccessLayer.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\DataAccessLayer.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Shared.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Shared.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Dapper.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\EntityFramework.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Ninject.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\Ninject.Extensions.Factory.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\OneDrive\Desktop\laba3\BusinessLogic\obj\Debug\Business.CF5D6E35.Up2Date
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\BusinessLogic.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\BusinessLogic.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\BusinessLogic.pdb
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Castle.Core.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Core.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Dapper.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\DataAccessLayer.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\EntityFramework.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Ninject.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Ninject.Extensions.Factory.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Shared.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Core.pdb
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Core.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\DataAccessLayer.pdb
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\DataAccessLayer.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Shared.pdb
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Shared.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Dapper.xml
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\EntityFramework.xml
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Ninject.xml
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\Ninject.Extensions.Factory.xml
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\obj\Debug\BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\obj\Debug\BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\obj\Debug\Business.CF5D6E35.Up2Date
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\obj\Debug\BusinessLogic.dll
+C:\Users\Admin\OneDrive\Desktop\laba4\BusinessLogic\obj\Debug\BusinessLogic.pdb

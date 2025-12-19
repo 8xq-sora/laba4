@@ -1,0 +1,228 @@
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.exe
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.deps.json
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.runtimeconfig.json
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\Core.dll
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\Core.pdb
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\Core.dll.config
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.AssemblyReference.cache
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.GenerateResource.cache
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfoInputs.cache
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfo.cs
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.sourcelink.json
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinForms.79E25943.Up2Date
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\refint\WinFormsApp.dll
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.genruntimeconfig.cache
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\ref\WinFormsApp.dll
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.MainForm.resources
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.addForm.resources
+C:\Users\Арина Спиридонова\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.InputIdForm.resources
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.exe
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.deps.json
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.runtimeconfig.json
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\bin\Debug\net8.0-windows\Core.dll
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\bin\Debug\net8.0-windows\Core.pdb
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\bin\Debug\net8.0-windows\Core.dll.config
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.AssemblyReference.cache
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.addForm.resources
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.InputIdForm.resources
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.MainForm.resources
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.GenerateResource.cache
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfoInputs.cache
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfo.cs
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.sourcelink.json
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinForms.79E25943.Up2Date
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\refint\WinFormsApp.dll
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.genruntimeconfig.cache
+C:\Users\Пользователь\source\repos\2курс1лаба\laba-1\WinFormsApp\obj\Debug\net8.0-windows\ref\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.exe
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.deps.json
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.runtimeconfig.json
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\Core.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\Core.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\bin\Debug\net8.0-windows\Core.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.addForm.resources
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.InputIdForm.resources
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.MainForm.resources
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfo.cs
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.sourcelink.json
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinForms.79E25943.Up2Date
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\refint\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.genruntimeconfig.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba 1\WinFormsApp\obj\Debug\net8.0-windows\ref\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.addForm.resources
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.InputIdForm.resources
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.MainForm.resources
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfo.cs
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.sourcelink.json
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\refint\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.exe
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.deps.json
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.runtimeconfig.json
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\EntityFramework.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\BusinessLogic.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\Core.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\DataAccessLayer.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\BusinessLogic.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\BusinessLogic.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\Core.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\Core.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\DataAccessLayer.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\DataAccessLayer.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinForms.79E25943.Up2Date
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.genruntimeconfig.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\obj\Debug\net8.0-windows\ref\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\Dapper.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba2\WinFormsApp\bin\Debug\net8.0-windows\EntityFramework.SqlServer.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.exe
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.deps.json
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.runtimeconfig.json
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Castle.Core.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Dapper.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\EntityFramework.SqlServer.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\EntityFramework.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Ninject.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Ninject.Extensions.Factory.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\BusinessLogic.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Core.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\DataAccessLayer.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\BusinessLogic.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\BusinessLogic.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Core.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Core.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\DataAccessLayer.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\DataAccessLayer.dll.config
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.addForm.resources
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.InputIdForm.resources
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.MainForm.resources
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfo.cs
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinForms.79E25943.Up2Date
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\refint\WinFormsApp.dll
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.genruntimeconfig.cache
+C:\Users\Admin\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\ref\WinFormsApp.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.exe
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll.config
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.deps.json
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Castle.Core.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Dapper.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\EntityFramework.SqlServer.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\EntityFramework.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Ninject.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Ninject.Extensions.Factory.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\BusinessLogic.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Core.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\DataAccessLayer.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\BusinessLogic.pdb
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\BusinessLogic.dll.config
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Core.pdb
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\Core.dll.config
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\DataAccessLayer.pdb
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\DataAccessLayer.dll.config
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.addForm.resources
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.InputIdForm.resources
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.MainForm.resources
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.sourcelink.json
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinForms.79E25943.Up2Date
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\refint\WinFormsApp.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\ref\WinFormsApp.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinForms.DataVisualization.Utilities.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinForms.DataVisualization.dll
+C:\Users\Admin\OneDrive\Desktop\по учебе\ais\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.DiagramForm.resources
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.addForm.resources
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.DiagramForm.resources
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.InputIdForm.resources
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.MainForm.resources
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.sourcelink.json
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\refint\WinFormsApp.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.deps.json
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\bin\Debug\net8.0-windows\WinFormsApp.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\bin\Debug\net8.0-windows\Core.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\bin\Debug\net8.0-windows\Shared.dll
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\bin\Debug\net8.0-windows\Shared.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\bin\Debug\net8.0-windows\Shared.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\bin\Debug\net8.0-windows\Core.pdb
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\bin\Debug\net8.0-windows\Core.dll.config
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinForms.79E25943.Up2Date
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\WinFormsApp.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\laba3\WinFormsApp\obj\Debug\net8.0-windows\ref\WinFormsApp.dll

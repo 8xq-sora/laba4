@@ -1,0 +1,235 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6827A53A-D859-45BF-A7AB-815A127C4F22}|BusinessLogic\\BusinessLogic.csproj|C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\businesslogic\\businesslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6827A53A-D859-45BF-A7AB-815A127C4F22}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\businesslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|c:\\users\\admin\\desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\winformsapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|solutionrelative:winformsapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|c:\\users\\admin\\desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\winformsapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|solutionrelative:winformsapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\dataaccesslayer\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\dataaccesslayer\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\dataaccesslayer\\daraaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\daraaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D054B9-51A6-43C5-B909-8C9DB06A7725}|Core\\Core.csproj|C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\core\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D054B9-51A6-43C5-B909-8C9DB06A7725}|Core\\Core.csproj|solutionrelative:core\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|c:\\users\\admin\\desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\winformsapp\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|solutionrelative:winformsapp\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\winformsapp\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|solutionrelative:winformsapp\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|c:\\users\\admin\\desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\winformsapp\\addform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|solutionrelative:winformsapp\\addform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\dataaccesslayer\\dapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\winformsapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|solutionrelative:winformsapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\MainForm.cs",
+              "RelativeToolTip": "WinFormsApp\\MainForm.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAUwBkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T06:14:50.826Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\DataAccessLayer\\Entity.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Entity.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\DataAccessLayer\\Entity.cs",
+              "RelativeToolTip": "DataAccessLayer\\Entity.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T09:47:27.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BusinessLogic.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\BusinessLogic\\BusinessLogic.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\BusinessLogic.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\BusinessLogic\\BusinessLogic.cs*",
+              "RelativeToolTip": "BusinessLogic\\BusinessLogic.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T10:26:14.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "addForm.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\addForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp\\addForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\addForm.cs",
+              "RelativeToolTip": "WinFormsApp\\addForm.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wCQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:56:22.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "addForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\addForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp\\addForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\addForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp\\addForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:56:14.083Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "addForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\addForm.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp\\addForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\addForm.Designer.cs",
+              "RelativeToolTip": "WinFormsApp\\addForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:56:07.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\DataAccessLayer\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\DataAccessLayer\\DatabaseInitializer.cs",
+              "RelativeToolTip": "DataAccessLayer\\DatabaseInitializer.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:56:41.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dapper.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\DataAccessLayer\\Dapper.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Dapper.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\DataAccessLayer\\Dapper.cs",
+              "RelativeToolTip": "DataAccessLayer\\Dapper.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwBsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:04:10.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\App.config",
+              "RelativeDocumentMoniker": "WinFormsApp\\App.config",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\App.config",
+              "RelativeToolTip": "WinFormsApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-04T10:42:14.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DaraAccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\DataAccessLayer\\DaraAccessLayer.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DaraAccessLayer.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\DataAccessLayer\\DaraAccessLayer.cs",
+              "RelativeToolTip": "DataAccessLayer\\DaraAccessLayer.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAUwDAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:09:25.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Core.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\Core\\Core.cs",
+              "RelativeDocumentMoniker": "Core\\Core.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\Core\\Core.cs",
+              "RelativeToolTip": "Core\\Core.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T06:28:34.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u043F\u043E \u0443\u0447\u0435\u0431\u0435\\ais\\laba2\\WinFormsApp\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T06:14:47.04Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

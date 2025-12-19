@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF42BA61-7EAC-4339-A07C-A9E1E1C6C6D2}|Presenter\\Presenter.csproj|C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\presenter\\presenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF42BA61-7EAC-4339-A07C-A9E1E1C6C6D2}|Presenter\\Presenter.csproj|solutionrelative:presenter\\presenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6827A53A-D859-45BF-A7AB-815A127C4F22}|BusinessLogic\\BusinessLogic.csproj|C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\businesslogic\\businesslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6827A53A-D859-45BF-A7AB-815A127C4F22}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\businesslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|c:\\users\\admin\\onedrive\\desktop\\laba3\\winformsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|solutionrelative:winformsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|c:\\users\\admin\\onedrive\\desktop\\laba3\\winformsapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|solutionrelative:winformsapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|c:\\users\\admin\\onedrive\\desktop\\laba3\\winformsapp\\diagramm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|solutionrelative:winformsapp\\diagramm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|c:\\users\\admin\\onedrive\\desktop\\laba3\\winformsapp\\diagramm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|solutionrelative:winformsapp\\diagramm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250C8E8F-E41C-4EF4-8F1A-B04198774118}|Shared\\Shared.csproj|C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\shared\\interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{250C8E8F-E41C-4EF4-8F1A-B04198774118}|Shared\\Shared.csproj|solutionrelative:shared\\interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D054B9-51A6-43C5-B909-8C9DB06A7725}|Core\\Core.csproj|C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\core\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D054B9-51A6-43C5-B909-8C9DB06A7725}|Core\\Core.csproj|solutionrelative:core\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\dataaccesslayer\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\dataaccesslayer\\daraaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F258BC-BA2B-415E-B31C-474162C991EF}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\daraaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|c:\\users\\admin\\onedrive\\desktop\\laba3\\winformsapp\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9498CFB7-A2F2-44E8-AD1D-C7B5BEC1D63F}|WinFormsApp\\WinFormsApp.csproj|solutionrelative:winformsapp\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Diagramm.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\WinFormsApp\\Diagramm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp\\Diagramm.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\WinFormsApp\\Diagramm.cs",
+              "RelativeToolTip": "WinFormsApp\\Diagramm.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:49:06.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Diagramm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\WinFormsApp\\Diagramm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp\\Diagramm.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\WinFormsApp\\Diagramm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp\\Diagramm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:49:01.23Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\WinFormsApp\\program.cs",
+              "RelativeDocumentMoniker": "WinFormsApp\\program.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\WinFormsApp\\program.cs",
+              "RelativeToolTip": "WinFormsApp\\program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:41:44.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DaraAccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\DataAccessLayer\\DaraAccessLayer.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DaraAccessLayer.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\DataAccessLayer\\DaraAccessLayer.cs",
+              "RelativeToolTip": "DataAccessLayer\\DaraAccessLayer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:49:20.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Interfaces.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\Shared\\Interfaces.cs",
+              "RelativeDocumentMoniker": "Shared\\Interfaces.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\Shared\\Interfaces.cs",
+              "RelativeToolTip": "Shared\\Interfaces.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowDgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:39:26.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "addForm.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\WinFormsApp\\addForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp\\addForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\WinFormsApp\\addForm.cs",
+              "RelativeToolTip": "WinFormsApp\\addForm.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAADwv08AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:11:36.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Presenter.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\Presenter\\Presenter.cs",
+              "RelativeDocumentMoniker": "Presenter\\Presenter.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\Presenter\\Presenter.cs",
+              "RelativeToolTip": "Presenter\\Presenter.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAqwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:58:25.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BusinessLogic.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\BusinessLogic\\BusinessLogic.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\BusinessLogic.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\BusinessLogic\\BusinessLogic.cs",
+              "RelativeToolTip": "BusinessLogic\\BusinessLogic.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAA3wA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:36:39.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\WinFormsApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\WinFormsApp\\MainForm.cs",
+              "RelativeToolTip": "WinFormsApp\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:35:43.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Core.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\Core\\Core.cs",
+              "RelativeDocumentMoniker": "Core\\Core.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\Core\\Core.cs",
+              "RelativeToolTip": "Core\\Core.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:36:28.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\DataAccessLayer\\Entity.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Entity.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\laba3\\DataAccessLayer\\Entity.cs",
+              "RelativeToolTip": "DataAccessLayer\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:36:05.402Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
